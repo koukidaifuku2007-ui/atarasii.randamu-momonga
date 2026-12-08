@@ -1,0 +1,13 @@
+{
+  "name": "random-momon-ga",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Random outbound link picker for momon:GA",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "express": "^4.21.2"
+  }
+}
